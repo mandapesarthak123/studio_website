@@ -1,0 +1,654 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blaze Photo Studio — Islampur</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ═══ LOADER ═══ -->
+    <div class="loader" id="loader">
+      <div class="loader-logo"><span>BLAZE</span> PHOTO</div>
+      <div class="loader-bar"></div>
+    </div>
+
+    <!-- ═══ CURSOR ═══ -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- ═══ NAV ═══ -->
+    <nav id="nav">
+      <a href="#home" class="nav-logo"><span>BLAZE</span> STUDIO</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#about">Studio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Get In Touch</a>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+
+    <!-- ═══ HERO ═══ -->
+    <section class="hero" id="home">
+      <div class="hero-bg"></div>
+      <div class="hero-grid"></div>
+      <div class="hero-content">
+        <div class="hero-tag">Premium Photography Studio · Islampur</div>
+        <h1 class="hero-title">
+          WHERE<br />
+          <span class="fire-word">LIGHT</span><br />
+          <span class="italic-word">Becomes</span><br />
+          ART
+        </h1>
+        <p class="hero-sub">
+          Crafting visuals that ignite emotion, capture truth, and leave an
+          eternal impression.
+        </p>
+        <div class="hero-actions">
+          <a href="#gallery" class="btn-primary"><span>View Portfolio</span></a>
+          <a href="#contact" class="btn-ghost">
+            Get In Touch
+            <svg width="16" height="12" viewBox="0 0 16 12" fill="none">
+              <path
+                d="M1 6h14M9 1l6 5-6 5"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <div class="scroll-line"></div>
+        <span class="scroll-text">Scroll to explore</span>
+      </div>
+      <div class="hero-counter">
+        <div class="num">500+</div>
+        <div class="label">Happy Clients</div>
+      </div>
+    </section>
+
+    <!-- ═══ MARQUEE ═══ -->
+    <div class="marquee-strip">
+      <div class="marquee-inner">
+        <span>Portrait Sessions</span>
+        <span>Wedding Photography</span>
+        <span>Fashion Shoots</span>
+        <span>Product Photography</span>
+        <span>Corporate Headshots</span>
+        <span>Baby &amp; Maternity</span>
+        <span>Pre-Wedding</span>
+        <span>Portrait Sessions</span>
+        <span>Wedding Photography</span>
+        <span>Fashion Shoots</span>
+        <span>Product Photography</span>
+        <span>Corporate Headshots</span>
+        <span>Baby &amp; Maternity</span>
+        <span>Pre-Wedding</span>
+      </div>
+    </div>
+
+    <!-- ═══ SERVICES ═══ -->
+    <section class="services" id="services">
+      <div class="services-header">
+        <div>
+          <div class="section-tag reveal">What We Do</div>
+          <h2 class="section-title reveal reveal-delay-1">
+            OUR <em>Services</em>
+          </h2>
+        </div>
+        <p class="services-desc reveal reveal-delay-2">
+          Every frame tells a story. We specialise in capturing moments that
+          last forever, with an eye for emotion and artistry.
+        </p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-num">01</div>
+          <div class="service-icon">💍</div>
+          <div class="service-name">Wedding Photography</div>
+          <p class="service-text">
+            Your love story deserves to be told beautifully. We document every
+            tear, every laugh, every stolen glance — for eternity.
+          </p>
+          <a href="#contact" class="service-link">Inquire now →</a>
+        </div>
+
+        <div class="service-card reveal reveal-delay-1">
+          <div class="service-num">02</div>
+          <div class="service-icon">👤</div>
+          <div class="service-name">Portrait Sessions</div>
+          <p class="service-text">
+            From individuals to families, we craft portraits that reveal the
+            soul behind the face — genuine, powerful, and unforgettable.
+          </p>
+          <a href="#contact" class="service-link">Inquire now →</a>
+        </div>
+
+        <div class="service-card reveal reveal-delay-2">
+          <div class="service-num">03</div>
+          <div class="service-icon">👗</div>
+          <div class="service-name">Fashion &amp; Editorial</div>
+          <p class="service-text">
+            High-impact fashion photography that commands attention. Bold
+            styling, dramatic lighting, and editorial excellence.
+          </p>
+          <a href="#contact" class="service-link">Inquire now →</a>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-num">04</div>
+          <div class="service-icon">📦</div>
+          <div class="service-name">Product Photography</div>
+          <p class="service-text">
+            Make your products irresistible. Clean, commercial, and
+            conversion-focused photography for brands and businesses.
+          </p>
+          <a href="#contact" class="service-link">Inquire now →</a>
+        </div>
+
+        <div class="service-card reveal reveal-delay-1">
+          <div class="service-num">05</div>
+          <div class="service-icon">🏢</div>
+          <div class="service-name">Corporate &amp; Events</div>
+          <p class="service-text">
+            Professional headshots, team photos, and corporate event
+            documentation that builds your brand identity.
+          </p>
+          <a href="#contact" class="service-link">Inquire now →</a>
+        </div>
+
+        <div class="service-card reveal reveal-delay-2">
+          <div class="service-num">06</div>
+          <div class="service-icon">👶</div>
+          <div class="service-name">Baby &amp; Maternity</div>
+          <p class="service-text">
+            The most precious season of life, captured with warmth and
+            tenderness. Newborn to milestone — every moment matters.
+          </p>
+          <a href="#contact" class="service-link">Inquire now →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ GALLERY ═══ -->
+    <section class="gallery" id="gallery">
+      <div class="gallery-header">
+        <div class="section-tag reveal">Our Work</div>
+        <h2 class="section-title reveal reveal-delay-1">
+          THE <em>Portfolio</em>
+        </h2>
+        <div class="gallery-filter reveal reveal-delay-2">
+          <button class="filter-btn active" data-filter="all">All Work</button>
+          <button class="filter-btn" data-filter="wedding">Weddings</button>
+          <button class="filter-btn" data-filter="portrait">Portraits</button>
+          <button class="filter-btn" data-filter="fashion">Fashion</button>
+          <button class="filter-btn" data-filter="product">Product</button>
+        </div>
+      </div>
+      <div class="gallery-grid reveal">
+        <div class="gallery-item" data-cat="wedding">
+          <div class="gallery-placeholder">
+            <div class="photo-bg p1" style="min-height: 500px">
+              <div class="gallery-art">💍</div>
+              <div
+                style="
+                  position: absolute;
+                  inset: 0;
+                  background:
+                    radial-gradient(
+                      circle at 70% 30%,
+                      rgba(255, 140, 66, 0.3) 0%,
+                      transparent 25%
+                    ),
+                    radial-gradient(
+                      circle at 20% 70%,
+                      rgba(201, 168, 76, 0.2) 0%,
+                      transparent 20%
+                    ),
+                    radial-gradient(
+                      circle at 50% 50%,
+                      rgba(255, 77, 0, 0.15) 0%,
+                      transparent 40%
+                    );
+                "
+              ></div>
+              <div
+                style="
+                  position: absolute;
+                  bottom: 0;
+                  left: 0;
+                  right: 0;
+                  height: 50%;
+                  background: linear-gradient(
+                    to top,
+                    rgba(10, 10, 10, 0.6),
+                    transparent
+                  );
+                "
+              ></div>
+            </div>
+          </div>
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-text">
+              <div class="cat">Wedding</div>
+              <div class="title">Golden Hour Ceremony</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-cat="portrait">
+          <div class="gallery-placeholder">
+            <div
+              class="photo-bg p2"
+              style="
+                min-height: 247px;
+                background: linear-gradient(
+                  135deg,
+                  #0a0a12 0%,
+                  #1a1a2e 50%,
+                  #0d0d1a 100%
+                );
+              "
+            >
+              <div class="gallery-art">🎭</div>
+              <div
+                style="
+                  position: absolute;
+                  inset: 0;
+                  background: radial-gradient(
+                    circle at 60% 40%,
+                    rgba(100, 100, 255, 0.12) 0%,
+                    transparent 50%
+                  );
+                "
+              ></div>
+            </div>
+          </div>
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-text">
+              <div class="cat">Portrait</div>
+              <div class="title">Studio Moody</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-cat="fashion">
+          <div class="gallery-placeholder">
+            <div
+              class="photo-bg"
+              style="
+                min-height: 247px;
+                background: linear-gradient(
+                  45deg,
+                  #1a0500 0%,
+                  #2d0a00 40%,
+                  #1a0500 100%
+                );
+              "
+            >
+              <div class="gallery-art">👗</div>
+              <div
+                style="
+                  position: absolute;
+                  inset: 0;
+                  background: radial-gradient(
+                    ellipse at 50% 30%,
+                    rgba(255, 77, 0, 0.2) 0%,
+                    transparent 60%
+                  );
+                "
+              ></div>
+            </div>
+          </div>
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-text">
+              <div class="cat">Fashion</div>
+              <div class="title">Editorial Fire</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-cat="product">
+          <div class="gallery-placeholder">
+            <div
+              class="photo-bg"
+              style="
+                min-height: 320px;
+                background: linear-gradient(
+                  160deg,
+                  #141414 0%,
+                  #1f1f00 50%,
+                  #141400 100%
+                );
+              "
+            >
+              <div class="gallery-art" style="font-size: 5rem">📦</div>
+              <div
+                style="
+                  position: absolute;
+                  inset: 0;
+                  background: radial-gradient(
+                    circle at 40% 60%,
+                    rgba(201, 168, 76, 0.15) 0%,
+                    transparent 50%
+                  );
+                "
+              ></div>
+            </div>
+          </div>
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-text">
+              <div class="cat">Product</div>
+              <div class="title">Luxury Goods</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-cat="wedding">
+          <div class="gallery-placeholder">
+            <div
+              class="photo-bg"
+              style="
+                min-height: 320px;
+                background: linear-gradient(
+                  200deg,
+                  #0a0500 0%,
+                  #1f1000 40%,
+                  #0a0800 100%
+                );
+              "
+            >
+              <div class="gallery-art" style="font-size: 5rem">🌹</div>
+              <div
+                style="
+                  position: absolute;
+                  inset: 0;
+                  background: radial-gradient(
+                    ellipse at 70% 50%,
+                    rgba(255, 77, 0, 0.18) 0%,
+                    transparent 55%
+                  );
+                "
+              ></div>
+            </div>
+          </div>
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-text">
+              <div class="cat">Wedding</div>
+              <div class="title">Intimate Vows</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-cat="portrait">
+          <div class="gallery-placeholder">
+            <div
+              class="photo-bg"
+              style="
+                min-height: 320px;
+                background: linear-gradient(
+                  45deg,
+                  #05050a 0%,
+                  #14141f 50%,
+                  #0a0a14 100%
+                );
+              "
+            >
+              <div class="gallery-art" style="font-size: 5rem">✨</div>
+              <div
+                style="
+                  position: absolute;
+                  inset: 0;
+                  background: radial-gradient(
+                    circle at 30% 40%,
+                    rgba(150, 100, 255, 0.1) 0%,
+                    transparent 50%
+                  );
+                "
+              ></div>
+            </div>
+          </div>
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-text">
+              <div class="cat">Portrait</div>
+              <div class="title">Fine Art Series</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ ABOUT ═══ -->
+    <div class="about" id="about">
+      <div class="about-visual reveal">
+        <div class="about-accent-box"></div>
+        <div class="about-main-img">
+          <div class="studio-icon">📷</div>
+          <div class="inner-glow"></div>
+          <div class="lens-ring"></div>
+          <div class="lens-ring"></div>
+          <div class="lens-ring"></div>
+        </div>
+        <div class="about-badge">
+          <div class="badge-num">7+</div>
+          <div class="badge-text">Years of<br />Excellence</div>
+        </div>
+      </div>
+
+      <div class="about-content reveal reveal-delay-2">
+        <div class="section-tag">Our Story</div>
+        <h2 class="section-title">
+          THE <em>Studio</em><br />BEHIND<br />THE LENS
+        </h2>
+        <p class="about-intro">
+          "We don't just take photographs — we create experiences that live
+          forever."
+        </p>
+        <p class="about-text">
+          Blaze Photo Studio was born from a deep passion for light, emotion,
+          and storytelling. Based in Islampur, we've spent years perfecting the
+          art of capturing authentic moments with a cinematic, high-end
+          aesthetic.
+        </p>
+        <p class="about-text">
+          Our fully equipped studio features professional lighting rigs, curated
+          backdrops, and a creative team that pushes the boundaries of visual
+          art — ensuring every session is a unique, unforgettable experience.
+        </p>
+        <div class="about-stats">
+          <div class="stat-item">
+            <div class="stat-num">500+</div>
+            <div class="stat-label">Sessions Done</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">98%</div>
+            <div class="stat-label">Client Satisfaction</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">12+</div>
+            <div class="stat-label">Award Wins</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ PROCESS ═══ -->
+    <section class="process">
+      <div class="process-header">
+        <div class="section-tag reveal">How It Works</div>
+        <h2 class="section-title reveal reveal-delay-1">
+          THE <em>Process</em>
+        </h2>
+      </div>
+      <div class="process-steps">
+        <div class="process-step reveal">
+          <div class="step-num">Step 01</div>
+          <div class="step-icon">💬</div>
+          <div class="step-title">Consultation</div>
+          <p class="step-text">
+            We begin with a conversation to understand your vision, goals, and
+            the story you want to tell.
+          </p>
+          <div class="step-connector"></div>
+        </div>
+        <div class="process-step reveal reveal-delay-1">
+          <div class="step-num">Step 02</div>
+          <div class="step-icon">🎨</div>
+          <div class="step-title">Creative Planning</div>
+          <p class="step-text">
+            Our team curates mood boards, lighting concepts, and shot lists
+            tailored to your session.
+          </p>
+          <div class="step-connector"></div>
+        </div>
+        <div class="process-step reveal reveal-delay-2">
+          <div class="step-num">Step 03</div>
+          <div class="step-icon">📸</div>
+          <div class="step-title">The Shoot</div>
+          <p class="step-text">
+            A relaxed, professional session where we capture authentic moments
+            with precision and artistry.
+          </p>
+          <div class="step-connector"></div>
+        </div>
+        <div class="process-step reveal reveal-delay-3">
+          <div class="step-num">Step 04</div>
+          <div class="step-icon">✨</div>
+          <div class="step-title">Delivery</div>
+          <p class="step-text">
+            Carefully edited, gallery-quality images delivered through a private
+            online gallery within 7–10 days.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ CONTACT (info only, no form) ═══ -->
+    <section class="contact" id="contact">
+      <div class="contact-inner">
+        <!-- LEFT: Details -->
+        <div>
+          <div class="section-tag reveal">Find Us</div>
+          <h2 class="contact-title reveal reveal-delay-1">
+            COME<br />VISIT THE<br /><em>Studio</em>
+          </h2>
+
+          <div class="contact-detail reveal reveal-delay-2">
+            <div class="contact-detail-icon">📍</div>
+            <div>
+              <div class="detail-label">Location</div>
+              <div class="detail-value">
+                Blaze Photo Studio, Islampur,<br />Sangli District, Maharashtra
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-detail reveal reveal-delay-2">
+            <div class="contact-detail-icon">📱</div>
+            <div>
+              <div class="detail-label">Phone</div>
+              <div class="detail-value">+91 98765 43210</div>
+            </div>
+          </div>
+
+          <div class="contact-detail reveal reveal-delay-3">
+            <div class="contact-detail-icon">📸</div>
+            <div>
+              <div class="detail-label">Instagram</div>
+              <div class="detail-value">@blaze_photo_studio</div>
+            </div>
+          </div>
+
+          <div class="contact-detail reveal reveal-delay-3">
+            <div class="contact-detail-icon">✉️</div>
+            <div>
+              <div class="detail-label">Email</div>
+              <div class="detail-value">hello@blazephotostudio.in</div>
+            </div>
+          </div>
+
+          <div class="contact-social reveal reveal-delay-4">
+            <a
+              href="https://www.instagram.com/blaze_photo_studio/"
+              target="_blank"
+              class="social-link"
+              title="Instagram"
+              >📷</a
+            >
+            <a href="#" class="social-link" title="WhatsApp">💬</a>
+            <a href="#" class="social-link" title="Email">✉️</a>
+            <a href="#" class="social-link" title="YouTube">🎥</a>
+          </div>
+        </div>
+
+        <!-- RIGHT: Map card + Hours -->
+        <div class="contact-map-side reveal reveal-delay-2">
+          <div class="map-card">
+            <div class="map-visual">
+              <div class="map-grid"></div>
+              <div class="map-pin">📍</div>
+            </div>
+            <div class="map-info">
+              <h3>Blaze Photo Studio</h3>
+              <p>Islampur, Sangli District<br />Maharashtra, India — 415409</p>
+              <a
+                href="https://maps.google.com/?q=Islampur,Sangli,Maharashtra"
+                target="_blank"
+              >
+                Open in Google Maps →
+              </a>
+            </div>
+          </div>
+
+          <div class="hours-card">
+            <h3>Studio Hours</h3>
+            <div class="hours-row">
+              <span class="day">Monday – Friday</span>
+              <span class="open">10:00 AM – 7:00 PM</span>
+            </div>
+            <div class="hours-row">
+              <span class="day">Saturday</span>
+              <span class="open">9:00 AM – 8:00 PM</span>
+            </div>
+            <div class="hours-row">
+              <span class="day">Sunday</span>
+              <span style="color: var(--mist)">By Appointment</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ FOOTER ═══ -->
+    <footer>
+      <div class="footer-inner">
+        <a href="#home" class="footer-logo"><span>BLAZE</span> STUDIO</a>
+        <p class="footer-copy">
+          © 2025 Blaze Photo Studio, Islampur. All rights reserved.<br />
+          Crafted with 🔥 for visual storytelling.
+        </p>
+        <a
+          href="https://www.instagram.com/blaze_photo_studio/"
+          target="_blank"
+          class="footer-insta"
+        >
+          📷 @blaze_photo_studio
+        </a>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
